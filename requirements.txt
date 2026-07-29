@@ -1,0 +1,10 @@
+langchain
+langchain-anthropic
+langchain-huggingface
+langchain-community
+langchain-chroma
+chromadb
+sentence-transformers
+pypdf
+streamlit
+python-dotenv
